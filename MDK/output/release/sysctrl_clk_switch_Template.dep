@@ -1,0 +1,311 @@
+Dependencies for Project 'sysctrl_clk_switch', Target 'Template': (DO NOT MODIFY !)
+CompilerVersion: 6220000::V6.22::ARMCLANG
+F (.\startup_hc32f003.s)(0x62D65DDF)(--cpu Cortex-M0+ -g --pd "__MICROLIB SETA 1" --diag_suppress=A1950W-I.\RTE\_Template-ID:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\Program\Keil_Pack\HDSC\HC32F003\1.0.1\Device\Include--pd "__UVISION_VERSION SETA 540"--pd "_RTE_ SETA 1"-o .\output\release\startup_hc32f003.o--depend .\output\release\startup_hc32f003.d)
+F (..\common\system_hc32f003.c)(0x62D64DF8)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/system_hc32f003.o -MMD)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\common\interrupts_hc32f003.c)(0x62D64DF8)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/interrupts_hc32f003.o -MMD)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\main.c)(0x62D64778)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/main.o -MMD)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+I (..\source\driver\inc\gpio.h)(0x62D64775)
+I (..\source\driver\inc\flash.h)(0x62D64775)
+F (..\source\driver\src\ddl.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/ddl.o -MMD)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\sysctrl.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/sysctrl.o -MMD)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\gpio.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/gpio.o -MMD)
+I (..\source\driver\inc\gpio.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\flash.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/flash.o -MMD)
+I (..\source\driver\inc\flash.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\ram.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/ram.o -MMD)
+I (..\source\driver\inc\ram.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\reset.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/reset.o -MMD)
+I (..\source\driver\inc\reset.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\spi.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/spi.o -MMD)
+I (..\source\driver\inc\spi.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\trim.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/trim.o -MMD)
+I (..\source\driver\inc\trim.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\uart.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/uart.o -MMD)
+I (..\source\driver\inc\uart.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\vc.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/vc.o -MMD)
+I (..\source\driver\inc\vc.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\wdt.c)(0x62D64776)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/wdt.o -MMD)
+I (..\source\driver\inc\wdt.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\adc.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/adc.o -MMD)
+I (..\source\driver\inc\adc.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\adt.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/adt.o -MMD)
+I (..\source\driver\inc\adt.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\bgr.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/bgr.o -MMD)
+I (..\source\driver\inc\bgr.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\bt.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/bt.o -MMD)
+I (..\source\driver\inc\bt.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\crc.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/crc.o -MMD)
+I (..\source\driver\inc\crc.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\i2c.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/i2c.o -MMD)
+I (..\source\driver\inc\i2c.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\lpm.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/lpm.o -MMD)
+I (..\source\driver\inc\lpm.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\lvd.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/lvd.o -MMD)
+I (..\source\driver\inc\lvd.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\driver\src\pca.c)(0x62D64775)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/pca.o -MMD)
+I (..\source\driver\inc\pca.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\base_types.h)(0x62D64779)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+F (..\source\APP\src\app.c)(0x685A150D)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/app.o -MMD)
+I (..\source\APP\inc\app.h)(0x68526007)
+I (..\source\BSP\inc\bsp.h)(0x6886D4AB)
+I (..\common\base_types.h)(0x62D64779)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+I (..\source\driver\inc\wdt.h)(0x62D64775)
+I (..\source\driver\inc\crc.h)(0x62D64775)
+I (..\source\driver\inc\gpio.h)(0x62D64775)
+I (..\source\driver\inc\flash.h)(0x62D64775)
+I (..\source\driver\inc\uart.h)(0x62D64775)
+I (..\source\driver\inc\bt.h)(0x62D64775)
+I (..\source\driver\inc\adt.h)(0x62D64775)
+I (..\source\driver\inc\adc.h)(0x62D64775)
+I (..\source\driver\inc\bgr.h)(0x62D64775)
+I (..\source\BSP\inc\bsp_adc.h)(0x684F8970)
+I (..\source\APP\inc\_task.h)(0x662F2E14)
+I (..\source\APP\inc\app_adc.h)(0x6852312E)
+I (..\source\APP\inc\app_uart.h)(0x6886D43E)
+F (..\source\APP\src\app_uart.c)(0x6886D46D)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/app_uart.o -MMD)
+F (..\source\APP\src\app_adc.c)(0x68524F4E)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/app_adc.o -MMD)
+I (..\source\APP\inc\app_adc.h)(0x6852312E)
+I (..\source\APP\inc\app.h)(0x68526007)
+I (..\source\BSP\inc\bsp.h)(0x6886D4AB)
+I (..\common\base_types.h)(0x62D64779)
+I (..\source\driver\inc\sysctrl.h)(0x62D64775)
+I (..\source\driver\inc\ddl.h)(0x62D64E0D)
+I (..\common\board_stkhc32f003.h)(0x62D64E0D)
+I (..\common\hc32f003.h)(0x62D65D35)
+I (D:\Program\Keil_Pack\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm0plus.h)(0x664BD888)
+I (..\common\system_hc32f003.h)(0x62D65CB9)
+I (..\common\interrupts_hc32f003.h)(0x62D64E0D)
+I (..\source\ddl_device.h)(0x62D65DDF)
+I (..\source\driver\inc\wdt.h)(0x62D64775)
+I (..\source\driver\inc\crc.h)(0x62D64775)
+I (..\source\driver\inc\gpio.h)(0x62D64775)
+I (..\source\driver\inc\flash.h)(0x62D64775)
+I (..\source\driver\inc\uart.h)(0x62D64775)
+I (..\source\driver\inc\bt.h)(0x62D64775)
+I (..\source\driver\inc\adt.h)(0x62D64775)
+I (..\source\driver\inc\adc.h)(0x62D64775)
+I (..\source\driver\inc\bgr.h)(0x62D64775)
+I (..\source\BSP\inc\bsp_adc.h)(0x684F8970)
+I (..\source\APP\inc\_task.h)(0x662F2E14)
+I (..\source\APP\inc\app_uart.h)(0x6886D43E)
+F (..\source\APP\src\app_interrupt.c)(0x6886D42C)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/app_interrupt.o -MMD)
+F (..\source\APP\src\_task.c)(0x66383BF6)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/_task.o -MMD)
+I (..\source\APP\inc\_task.h)(0x662F2E14)
+I (..\common\base_types.h)(0x62D64779)
+F (..\source\BSP\src\bsp.c)(0x6886D402)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/bsp.o -MMD)
+F (..\source\BSP\src\bsp_adc.c)(0x6886D412)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -Wno-covered-switch-default -Wno-unreachable-code-break -I ../common -I ../source -I ../source/driver/inc -I ../source/APP/inc -I ../source/BSP/inc-I./RTE/_Template-ID:/Program/Keil_Pack/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Program/Keil_Pack/HDSC/HC32F003/1.0.1/Device/Include-D__UVISION_VERSION="540" -D_RTE_-o ./output/release/bsp_adc.o -MMD)
+F (..\readme.txt)(0x62D64E0D)()
